@@ -4,6 +4,9 @@ Hi guys, thanks for downloading and testing my mod 😄
 
 #  Classes
 ***
-### * 👊 Forcemaster :muscle: 
-### * 🪓Berserker :wolf:
-### * ⚔️ Witcher :scroll:
+### * 👊 Forcemaster 
+:muscle: Physical Melee Class, fights with Knuckles and strong Skills.
+### * 🪓Berserker 
+:wolf: Pure offense, demolishes his enemies with his axes.
+### * ⚔️ Witcher 
+:scroll: You dont like sticking to one playstyle or damage type? Then the Witcher is perfect for you!
