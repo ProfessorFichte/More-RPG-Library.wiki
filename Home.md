@@ -2,8 +2,8 @@
 
 Hi guys, thanks for downloading and testing my mod 😄
 
-### Classes
+#  Classes
 ***
-* 👊 Forcemaster :muscle: 
-* 🪓Berserker :wolf:
-* ⚔️ Witcher :scroll:
+### * 👊 Forcemaster :muscle: 
+### * 🪓Berserker :wolf:
+### * ⚔️ Witcher :scroll:
