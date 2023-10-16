@@ -1,9 +1,26 @@
 ![](https://cdn-raw.modrinth.com/data/Wkc3lwHo/images/05e36c25e9eeef89765949ef0c36ed5f2de04b28.png)
 
 Hi guys, thanks for downloading and testing my mod 😄 The wiki is under construction 😃!
-
-#  Classes
 ***
+
+# How to:
+## Getting started
+You can find a Spell Binding table in structures or craft it. When you have access to a table, put a book in it, then you can choose which spell book you want to create. Equip the spell book in your trinket slot and use a weapon in your mainhand, that is assigned to the spell pool to cast spells. Some Spells require certain items or other costs, to cast the skill. Some weapons have spells bound to them, you can use these spells without a spell book.
+
+## Skills
+In the wiki you can sby the following icons, the MagicSchool that the Skill is assigned to:
+- 💪Physical Melee
+- 🔮Arcane
+- 🔥Fire
+- ❄️Frost
+- 💚Healing
+- ⚡️Lightning
+- 👻Soul
+
+You can also see, to which spell book or weapon a spell is bound. 
+
+***
+#  Classes
 ## 👊 Forcemaster 
 :muscle: Physical & Arcane Caster / Melee Class, fights with Knuckles and strong Skills.
 <details>
@@ -50,3 +67,5 @@ Hi guys, thanks for downloading and testing my mod 😄 The wiki is under constr
 * ❄️Aard Frost Sweep ![Aard Frost](https://raw.githubusercontent.com/ProfessorFichte/More-RPG-Classes/master/src/main/resources/assets/more_rpg_classes/textures/spell/aard_sweep_frost.png)
 > Deals instant damage in a 360° Area, knocks enemies a little bit back and gives them the "Frozen Solid" effect.
 </details>
+
+***
