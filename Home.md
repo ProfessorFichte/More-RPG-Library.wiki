@@ -6,9 +6,8 @@ Hi guys, thanks for downloading and testing my mod 😄 The wiki is under constr
 ***
 ## 👊 Forcemaster 
 :muscle: Physical & Arcane Caster / Melee Class, fights with Knuckles and strong Skills.
-### 
 <details>
-  <summary>Forcemaster Skills</summary>
+ <summary>Forcemaster Skills </summary>
 
 * 💪Straight Punch
 > Deals instant damage, and gives the enemy the "Weakness" effect. If the player has the "Stonehand" effect active, the target will be stunned.
