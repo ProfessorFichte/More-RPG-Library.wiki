@@ -9,11 +9,11 @@ Hi guys, thanks for downloading and testing my mod 😄 The wiki is under constr
 <details>
  <summary>Forcemaster Skills </summary>
 
-* 💪Straight Punch
+* 💪Straight Punch ![Straight Punch](https://raw.githubusercontent.com/ProfessorFichte/More-RPG-Classes/master/src/main/resources/assets/more_rpg_classes/textures/spell/straight_punch.png)
 > Deals instant damage, and gives the enemy the "Weakness" effect. If the player has the "Stonehand" effect active, the target will be stunned.
-* 💪Stone Hand
+* 💪Stone Hand ![Stonehand](https://raw.githubusercontent.com/ProfessorFichte/More-RPG-Classes/master/src/main/resources/assets/more_rpg_classes/textures/spell/stonehand.png)
 > Gives the player the "Stonehand" status effect.
-* 🔮Asalraalaikum
+* 🔮Asalraalaikum ![Asal](https://raw.githubusercontent.com/ProfessorFichte/More-RPG-Classes/master/src/main/resources/assets/more_rpg_classes/textures/spell/asal.png)
 > Concentrates all power and then deals a huge amount of damage on a target, exhausts the caster heavily.
 
 
@@ -25,11 +25,11 @@ Hi guys, thanks for downloading and testing my mod 😄 The wiki is under constr
 <details>
   <summary>Berserker Skills</summary>
 
-* 💪Bloody Strike
+* 💪Bloody Strike ![Bloody Strike](https://raw.githubusercontent.com/ProfessorFichte/More-RPG-Classes/master/src/main/resources/assets/more_rpg_classes/textures/spell/bloody_strike.png)
 > Deals instant damage and gives the player the "Regeneration effect" if the target is not Undead 🧟.
-* 💪Wild Rage
+* 💪Wild Rage ![Wild Rage](https://raw.githubusercontent.com/ProfessorFichte/More-RPG-Classes/master/src/main/resources/assets/more_rpg_classes/textures/spell/wild_rage.png)
 > Gives the player the "Rage" status effect.
-* 💪Whirl
+* 💪Whirl ![Whirl](https://raw.githubusercontent.com/ProfessorFichte/More-RPG-Classes/master/src/main/resources/assets/more_rpg_classes/textures/spell/whirl.png)
 > Deals damage in a 360° Area for 5 seconds.
 </details>
 
@@ -39,14 +39,14 @@ Hi guys, thanks for downloading and testing my mod 😄 The wiki is under constr
 <details>
   <summary>Witcher Skills</summary>
 
-* ⚡️Aard
+* ⚡️Aard  ![Aard](https://raw.githubusercontent.com/ProfessorFichte/More-RPG-Classes/master/src/main/resources/assets/more_rpg_classes/textures/spell/aard.png)
 > Deals instant damage in a 180° Area, knocks enemies back.
-* 🔥Igni
+* 🔥Igni ![Igni](https://raw.githubusercontent.com/ProfessorFichte/More-RPG-Classes/master/src/main/resources/assets/more_rpg_classes/textures/spell/igni.png)
 > Deals instant damage in a 180° Area, sets enemies on fire.
-* 💚Quen
+* 💚Quen ![Quen](https://raw.githubusercontent.com/ProfessorFichte/More-RPG-Classes/master/src/main/resources/assets/more_rpg_classes/textures/spell/quen.png)
 > Gives you the absorption effect.
-* 🔥Igni Fire Stream
+* 🔥Igni Fire Stream ![Igni Molten Stream](https://raw.githubusercontent.com/ProfessorFichte/More-RPG-Classes/master/src/main/resources/assets/more_rpg_classes/textures/spell/igni_firestream_melt.png)
 > Active hot fire stream deals damage for 5 seconds, deals little damage but gives enemies the "Melted Armor" effect.
-* ❄️Aard Frost Sweep
+* ❄️Aard Frost Sweep ![Aard Frost](https://raw.githubusercontent.com/ProfessorFichte/More-RPG-Classes/master/src/main/resources/assets/more_rpg_classes/textures/spell/aard_sweep_frost.png)
 > Deals instant damage in a 360° Area, knocks enemies a little bit back and gives them the "Frozen Solid" effect.
 </details>
