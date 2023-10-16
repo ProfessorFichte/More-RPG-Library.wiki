@@ -8,7 +8,7 @@ Hi guys, thanks for downloading and testing my mod 😄 The wiki is under constr
 You can find a Spell Binding table in structures or craft it. When you have access to a table, put a book in it, then you can choose which spell book you want to create. Equip the spell book in your trinket slot and use a weapon in your mainhand, that is assigned to the spell pool to cast spells. Some Spells require certain items or other costs, to cast the skill. Some weapons have spells bound to them, you can use these spells without a spell book.
 
 ## Skills
-In the wiki you can sby the following icons, the MagicSchool that the Skill is assigned to:
+In the wiki you can see by the following icons, the MagicSchool that the Skill is assigned to:
 - 💪Physical Melee
 - 🔮Arcane
 - 🔥Fire
