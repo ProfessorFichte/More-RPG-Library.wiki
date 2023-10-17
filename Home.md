@@ -69,3 +69,18 @@ You can also see, to which spell book or weapon a spell is bound.
 </details>
 
 ***
+# New Weapons
+
+***
+# What is Planned for the future?
+<details>
+  <summary>Spoiler!</summary>
+
+* Custom Armor for each class
+* More Skills for the existing classes
+* New classes
+> The Seraph👼: Uses the 💚 heal magic school. Concentrates on mostly on buffing allies and debuffing enemies to support other players. Can also heal and deal magic damage.
+
+</details>
+
+***
