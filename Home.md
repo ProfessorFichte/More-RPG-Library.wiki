@@ -12,11 +12,11 @@ I will appreciate your feedback. 😊
 
 ***
 
-# How to:
+# How to ✍️ :
 ## Getting started
 You can find a Spell Binding table in structures or craft it. When you have access to a table, put a book in it, then you can choose which spell book you want to create. Equip the spell book in your trinket slot and use a weapon in your mainhand, that is assigned to the spell pool to cast spells. Some Spells require certain items or other costs, to cast the skill. Some weapons have spells bound to them, you can use these spells without a spell book.
 
-## Skills
+## Spells ✨ 
 In the wiki you can see by the following icons, the MagicSchool that the Skill is assigned to:
 - 💪Physical Melee
 - 🔮Arcane
@@ -29,7 +29,7 @@ In the wiki you can see by the following icons, the MagicSchool that the Skill i
 You can also see, to which spell book or weapon a spell is bound. 
 
 ***
-#  Classes
+#  Classes 📖 :
 ## 👊 Forcemaster 
 :muscle: Physical & Arcane Caster / Melee Class, fights with Knuckles and strong Skills. Dont get caught by his combos.
 <details>
@@ -156,7 +156,7 @@ You can also see, to which spell book or weapon a spell is bound.
 </details>
 
 ***
-# What is Planned for the future?
+# What is Planned for the future? 📃 
 <details>
   <summary>Spoiler!</summary>
 
