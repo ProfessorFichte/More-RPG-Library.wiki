@@ -60,7 +60,7 @@ You can also see, to which spell book or weapon a spell is bound.
 </details>
 
 
-## ⚔️ Witcher 
+## 🗡️Witcher 
 :scroll: You dont like sticking to one playstyle or damage type? Then the Witcher is perfect for you! He is a tactical allrounder with access to many MagicSchools and PhysicalDamage!
 <details>
   <summary>Witcher Skills</summary>
@@ -165,10 +165,26 @@ You can also see, to which spell book or weapon a spell is bound.
 * Changing of the sepll pools
 * Config File
 * Balancing
-* New classes
-> The Seraph👼: Uses the 💚 heal magic school. Concentrates on mostly on buffing allies and debuffing enemies to support other players. Can also heal and deal magic damage. The seraph will use a new Weapon calles "Stick".
+* New classes I thought of, not sure if I will create all of them
+> ❓ = not currently worked on ✔️ = currently worked on
 
-> Subclass: Witcher Fencemaster ⚔️ : Only physical melee Spells for the witcher, you can see it as a sub class. If you dont want to play with signs as a witcher, you can choose this path like in the original game 😄 
+> ✔️Seraph👼: Uses the 💚 heal magic school. Allrounder for healing, buffing allies and debuffing enemies to support other players. The seraph will use a new Weapon calles "Stick".
+
+> ❓Subclass: Witcher Fencemaster 🗡️: Only melee Spells with the 💪Physical Melee magic school for this witcher, you can see it as a sub class. If you dont want to play with signs as a witcher, you can choose this path like in the original game 😄 Also considered a alchemy witcher subclass with bombs, oils and potions too, but im not 100% sure about it because i find it too complicated to implement
+
+> ❓Psykeeper 💫: Uses the 👻 soul magic school, be careful if he puts too many debuffs on you. He tricks your mind and gets stronger against targets with many debuffs. Not sure which weapons, maybe some new types of wands.
+
+> ❓Jester 🪀: Will use a new "YoYo" weapon.
+
+> ❓Blade ⚔️: Will use new dual broadswords
+
+> ❓Templar 🛡️: Will use new big axes or swords, or vanilla axe/swords with shields
+
+> ❓Terra Wizard 🌎:
+
+> ❓Aqua Wizard 💧:
+
+> ❓Storm Wizard 🌬️:
 
 </details>
 
