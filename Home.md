@@ -29,7 +29,7 @@ In the wiki you can see by the following icons, the MagicSchool that the Skill i
 You can also see, to which spell book or weapon a spell is bound. 
 
 ***
-#  Classes 📖 :
+#  Classes and Spells 📖 :
 ## 👊 Forcemaster 
 :muscle: Physical & Arcane Caster / Melee Class, fights with Knuckles and strong Skills. Dont get caught by his combos.
 <details>
