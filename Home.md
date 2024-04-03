@@ -168,7 +168,7 @@ You can also see, to which spell book or weapon a spell is bound.
 * New classes I thought of, not sure if I will create all of them
 > ❓ = not currently worked on ✔️ = currently worked on
 
-> ✔️Seraph👼: Uses the 💚 heal magic school. Allrounder for healing, buffing allies and debuffing enemies to support other players. The seraph will use a new Weapon calles "Stick".
+> ❓Seraph👼: Uses the 💚 heal magic school. Allrounder for healing, buffing allies and debuffing enemies to support other players. The seraph will use a new Weapon calles "Stick".
 
 > ❓Subclass: Witcher Fencemaster 🗡️: Only melee Spells with the 💪Physical Melee magic school for this witcher, you can see it as a sub class. If you dont want to play with signs as a witcher, you can choose this path like in the original game 😄 Also considered a alchemy witcher subclass with bombs, oils and potions too, but im not 100% sure about it because i find it too complicated to implement
 
