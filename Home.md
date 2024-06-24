@@ -1,5 +1,6 @@
 ![](https://cdn-raw.modrinth.com/data/Wkc3lwHo/images/05e36c25e9eeef89765949ef0c36ed5f2de04b28.png)
 
+# DISCLAIMER: HEAVILY OUTDATED
 Hi guys, thanks for downloading and testing my mod 😄 The wiki is under construction and the mod is a early Alpha state😃! 
 
 Everything in this mod, especially the spells, classes, armor and weapons are heavily inspired by the following games:
